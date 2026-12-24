@@ -1,15 +1,15 @@
 {
-  "last_key": "unknown|None",
+  "last_key": "closed|north_to_south",
   "last_status": {
-    "status": "unknown",
-    "status_fa": "نامشخص",
-    "direction": null,
-    "direction_fa": null,
-    "evidence": "برنامه قطع برق چند منطقه چالوس فردا یکشنبه ۱۵ آذر @chaluscity1",
-    "confidence": 0.0,
-    "source": "https://t.me/chaluscity1/7907",
-    "published": "2026-12-05T20:07:55+00:00",
-    "checked_at": "2026-12-06T00:36+00:00",
-    "raw_title": "برنامه قطع برق چند منطقه چالوس فردا یکشنبه ۱۵ آذر @chaluscity1"
+    "status": "closed",
+    "status_fa": "بسته (مسدود)",
+    "direction": "north_to_south",
+    "direction_fa": "شمال به جنوب",
+    "evidence": "جاده چالوس ساعت ۱۴:۳۰ از شمال به جنوب مسدود میشه جاده ساعت ۱۷ از جنوب به شمال یکطرفست @chaluscity1",
+    "confidence": 0.85,
+    "source": "https://t.me/chaluscity1/7941",
+    "published": "2026-12-23T17:18:36+00:00",
+    "checked_at": "2026-12-24T00:44+00:00",
+    "raw_title": "جاده چالوس ساعت ۱۴:۳۰ از شمال به جنوب مسدود میشه جاده ساعت ۱۷ از جنوب به شمال یکطرفست @chaluscity1"
   }
 }
