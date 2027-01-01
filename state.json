@@ -1,15 +1,15 @@
 {
-  "last_key": "closed|north_to_south",
+  "last_key": "closed|None",
   "last_status": {
     "status": "closed",
     "status_fa": "بسته (مسدود)",
-    "direction": "north_to_south",
-    "direction_fa": "شمال به جنوب",
-    "evidence": "جاده چالوس ساعت ۱۴:۳۰ از شمال به جنوب مسدود میشه جاده ساعت ۱۷ از جنوب به شمال یکطرفست @chaluscity1",
+    "direction": null,
+    "direction_fa": null,
+    "evidence": "جاده چالوس به علت بارش برف و نامساعد بودن هوا تا اطلاع ثانوی مسدود شد @chaluscity1",
     "confidence": 0.85,
-    "source": "https://t.me/chaluscity1/7941",
-    "published": "2026-12-23T17:18:36+00:00",
-    "checked_at": "2026-12-24T00:44+00:00",
-    "raw_title": "جاده چالوس ساعت ۱۴:۳۰ از شمال به جنوب مسدود میشه جاده ساعت ۱۷ از جنوب به شمال یکطرفست @chaluscity1"
+    "source": "https://t.me/chaluscity1/7942",
+    "published": "2026-12-31T21:47:28+00:00",
+    "checked_at": "2027-01-01T00:41+00:00",
+    "raw_title": "جاده چالوس به علت بارش برف و نامساعد بودن هوا تا اطلاع ثانوی مسدود شد @chaluscity1"
   }
 }
