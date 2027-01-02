@@ -1,10 +1,10 @@
 {
   "sources": {
-    "khabarforisari": 231515,
-    "babolnews": 116594,
+    "khabarforisari": 231535,
+    "babolnews": 116596,
     "amolnoor": 175060,
-    "nowshahrcity1": 2083,
-    "ramsar11": 57283,
+    "nowshahrcity1": 2090,
+    "ramsar11": 57298,
     "ostandarimazandaran_ir": 12978
   },
   "published": {
@@ -127,11 +127,15 @@
     "7c2f878a0ebe5f523937c029270474ff2ee433ab8a09dc3b13cea39d5457fed0": 1798860766.426748,
     "f91ece89b7f2173eb0df1c8a257b1bcca3d93f32607873fbb0624a12be40d68a": 1798860766.426748,
     "9c3d954bb386024f5cc672a339b8a8affc333fcad48ab07d75bf25e63b0df5f7": 1798860766.426748,
-    "ce52fa67e160701a7f5c695f1e1bf1dd5b35ef747121742351970c32023a2bde": 1798860766.426748
+    "ce52fa67e160701a7f5c695f1e1bf1dd5b35ef747121742351970c32023a2bde": 1798860766.426748,
+    "72e6a0e444c6f9bd3de5fd8bb2c1469ad61aedb3bd38cd4d8573ccd391b70cfa": 1798886896.8914,
+    "a964acfc3c8aba3c532ece19db29699396f8e7eaac2af51fec5509ba7a22610f": 1798886896.8914,
+    "fbaa2db3af7d51866f55ff7308a643c5ab828f847e1f55fad814ece8df300966": 1798886896.8914,
+    "7db260c52faada5f122cb377debf2650b39ac7bdfc550c5f3084a4fc98253902": 1798886896.8914
   },
-  "last_run": "2027-01-02T03:32:46.426748+00:00",
+  "last_run": "2027-01-02T10:48:16.891400+00:00",
   "daily": {
     "date": "2027-01-02",
-    "count": 8
+    "count": 12
   }
 }
